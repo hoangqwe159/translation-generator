@@ -1,0 +1,11 @@
+{
+    "extends": "../../tsconfig.base.json",
+    "compilerOptions": {
+        "tsBuildInfoFile": "../../build/cache/ts/translation-generator.lib.tsbuildinfo",
+        "rootDir": "./src",
+        "outDir": "./_dist"
+    },
+    "include": ["./src/**/*", "src/vitest.config.ts"],
+    "exclude": ["./_dist/**/*", "./node_modules/**/*", "./scripts/**/*"],
+    "references": []
+}

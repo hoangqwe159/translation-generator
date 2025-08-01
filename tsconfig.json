@@ -1,0 +1,13 @@
+{
+    "extends": "../../tsconfig.base.json",
+    "compilerOptions": {
+        "tsBuildInfoFile": "../../build/cache/ts/translation-generator.tsbuildinfo"
+    },
+    "include": [], // Intentionally empty
+    "references": [
+        {
+            "path": "./tsconfig.lib.json"
+        }
+    ]
+    // Intentionally empty
+}
